@@ -1,0 +1,21 @@
+# 공개 레포지토리: 원고, 논문, 교재 등 재배포하면 안 되는 파일이 올라가지 않게 막음
+*.pdf
+*.hwp
+*.hwpx
+*.djvu
+
+# 개인정보가 보이는 메일 캡처
+mail_capture/
+*.png
+*.jpg
+*.jpeg
+
+# 비공개 보관소 자료가 실수로 섞이지 않게 막음
+05_peer_reports/
+06_manuscript/
+*_peer.*
+
+# 임시 파일
+~$*
+.DS_Store
+Thumbs.db
