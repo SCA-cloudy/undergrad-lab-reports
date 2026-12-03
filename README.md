@@ -25,7 +25,7 @@
 | 제출 레포트 | 내용 | 파일 |
 |---|---|---|
 | 2021.06.26 | 배양, Mini prep(키트), 용출, Nanodrop. 2차 측정에서 순도 개선 | [docx](03_reports/2021-06-26_culture_miniprep.docx) |
-| 2021.07.04 | 단일 콜로니 확보, 배양, Midi prep, 키트와 하우스 프로토콜 비교, Nanodrop | [docx](03_reports/2021-07-04_midiprep_nanodrop.docx) |
+| 2021.07.04 | 단일 콜로니 확보, 배양, Midi prep(키트와 하우스 프로토콜 기록, 결과표는 키트만), Nanodrop | [docx](03_reports/2021-07-04_midiprep_nanodrop.docx) |
 | 2021.07.18 | Competent cell 제작(DH5α, BL21), DpnI 처리, 형질전환 | [docx](03_reports/2021-07-18_competent_cell_transformation.docx) |
 | 2021.07.25 | 플라스미드 재추출, 제한효소 삽입 확인, 형질전환, 발현 유도와 SDS-PAGE | [docx](03_reports/2021-07-25_digestion_transformation_expression.docx) |
 | 2021.08.01 | 재형질전환, 대량 배양, 세포 파쇄, 정제와 SDS-PAGE | [docx](03_reports/2021-08-01_expression_purification.docx) |
@@ -57,6 +57,19 @@ LB 배지 제작과 멸균, 대장균 배양과 스트리킹, 알칼리 용해�
 | 2021-08-05_prep_nanodrop_peer.xlsx | 210805 prep 결과.xlsx (동기 작성) |
 | 2021-08-05_kit_prep_peer.xlsx | 210805 kit prep 결과.xlsx (동기 작성, 위 파일의 키트 부분만 있는 중복본) |
 | sample_list_2021-06-24_to_08-09.xlsx | 2021.06.24-08.09 (작성자 이름) Sample list.xlsx |
+
+## 원본 표기의 오타로 보이는 부분
+
+원본 파일은 고치지 않고 그대로 두었습니다. 비교하면서 오타로 보이는 곳은 다음과 같고, 근거는 [`04_data/NOTES.md`](04_data/NOTES.md)에 있습니다.
+
+| 파일 | 원문 | 판단 |
+|---|---|---|
+| `2021-07-02_nanodrop.xlsx` | C90S 원액 A260/A280 `0.83` | `1.83`의 오타 (A260, A280으로 계산하면 약 1.83, 레포트에는 1.83) |
+| `2021-07-02_nanodrop.xlsx` | C191S, C32S/C191A 원액의 파장 `260` | `230`의 오타로 보임 (레포트에는 230) |
+| `2021-08-05_prep_nanodrop_peer.xlsx` | 농도 단위 `ng/nl` | `ng/µL`의 오기 (값이 A260 × 50과 일치) |
+| `2021.06.26 Report` | `mGST01` | `mGSTO1`의 오타 |
+
+이중 변이체 표기(`C32S/C191A`, `C32SC90A`, `C90A/C32S`, `32s90a` 등)는 섞여 있지만 오타로 단정하지 않고 원문 그대로 두었습니다.
 
 ## 동기 자료에 대한 안내
 
