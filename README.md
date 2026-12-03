@@ -5,7 +5,7 @@
 - 기간: 2021.05 ~ 2021.11
 - 주제: 마우스 mGSTO1 시스테인 돌연변이체(단일·이중)의 플라스미드 준비, 형질전환, 단백질 발현과 정제
 - 성격: **당시 제출한 레포트를 그대로 보관**한 것입니다. 오류나 부족한 부분이 있을 수 있고, 원문은 고치지 않았습니다.
-- 일부 자료(함께 실험한 동기가 작성한 자료, 투고 중 원고와 번역 과제)는 **비공개 보관소**에 있습니다: [undergrad-lab-archive](https://github.com/SCA-cloudy/undergrad-lab-archive) (접근 권한 필요)
+- 일부 자료(동기가 작성한 레포트, 투고 중 원고와 번역 과제)는 **비공개 보관소**에 있습니다: [undergrad-lab-archive](https://github.com/SCA-cloudy/undergrad-lab-archive) (접근 권한 필요)
 
 ## 활동 흐름
 
@@ -54,7 +54,15 @@ LB 배지 제작과 멸균, 대장균 배양과 스트리킹, 알칼리 용해�
 | 2021-08-01_expression_purification.docx | 2021.08.01 Report.docx |
 | pipetting_1st_2021-06.xlsx | 피펫팅 1차-변준혁.xlsx |
 | 2021-07-02_nanodrop.xlsx | 210702 prep nanodrop result.xlsx |
+| 2021-08-05_prep_nanodrop_peer.xlsx | 210805 prep 결과.xlsx (동기 작성) |
+| 2021-08-05_kit_prep_peer.xlsx | 210805 kit prep 결과.xlsx (동기 작성, 위 파일의 키트 부분만 있는 중복본) |
 | sample_list_2021-06-24_to_08-09.xlsx | 2021.06.24-08.09 (작성자 이름) Sample list.xlsx |
+
+## 동기 자료에 대한 안내
+
+- `04_data`의 `*_peer.xlsx` 2개(2021.08.05 Nanodrop)는 **동기가 작성한 자료**이며, 본인 동의를 받아 포함했습니다.
+- `Sample list`는 동기와 함께 쓴 표라 동기 이름이 시트에 들어 있습니다.
+- 저작권은 작성자에게 있습니다.
 
 ## 포함하지 않은 것
 
